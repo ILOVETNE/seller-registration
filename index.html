@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Join as Artisan Supplier – Traditional NorthEast</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal:        #00897B;
+    --teal-light:  #26A69A;
+    --teal-dark:   #00695C;
+    --teal-pale:   #E0F2F1;
+    --amber:       #FF8F00;
+    --amber-light: #FFB300;
+    --amber-pale:  #FFF8E1;
+    --amber-dark:  #E65100;
+    --green:       #00C853;
+    --green-pale:  #E8F5E9;
+    --green-dark:  #00A040;
+    --text-dark:   #1A2B3C;
+    --text-mid:    #3D5166;
+    --text-soft:   #607D8B;
+    --bg:          #FDFAF6;
+    --white:       #FFFFFF;
+    --radius-sm:   8px;
+    --radius-md:   14px;
+    --radius-lg:   20px;
+    --shadow-sm:   0 2px 10px rgba(0,0,0,.07);
+    --shadow-md:   0 4px 24px rgba(0,0,0,.10);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-dark);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .as { font-family: 'Hind Siliguri', 'Poppins', sans-serif; }
+
+  .page { max-width: 680px; margin: 0 auto; padding: 0 16px 56px; }
+
+  /* ── Hero ── */
+  .hero { padding: 32px 0 24px; text-align: center; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--amber-pale); color: var(--amber-dark);
+    font-size: 11px; font-weight: 700; letter-spacing: .07em;
+    text-transform: uppercase; padding: 5px 14px;
+    border-radius: 100px; margin-bottom: 18px;
+    border: 1px solid rgba(255,143,0,.2);
+  }
+
+  .hero-craft-path {
+    display: flex; justify-content: center; align-items: center;
+    gap: 6px; margin-bottom: 20px; flex-wrap: wrap;
+  }
+
+  .craft-step { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .craft-emoji { font-size: 30px; line-height: 1; }
+  .craft-label { font-size: 10px; font-weight: 600; color: var(--text-soft); letter-spacing: .04em; text-transform: uppercase; }
+  .craft-arrow { font-size: 18px; color: var(--teal-light); margin-bottom: 16px; flex-shrink: 0; }
+
+  .hero h1 { font-size: clamp(20px, 5.5vw, 30px); font-weight: 800; line-height: 1.25; color: var(--text-dark); margin-bottom: 8px; }
+  .hero h1 .highlight {
+    background: linear-gradient(135deg, var(--amber), var(--amber-light));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .hero-as { font-family: 'Hind Siliguri', sans-serif; font-size: clamp(14px, 3.8vw, 18px); font-weight: 600; color: var(--teal-dark); margin-bottom: 14px; line-height: 1.4; }
+  .hero-sub { font-size: 13.5px; color: var(--text-mid); max-width: 480px; margin: 0 auto 6px; line-height: 1.7; }
+  .hero-sub-as { font-family: 'Hind Siliguri', sans-serif; font-size: 13px; color: var(--text-soft); max-width: 480px; margin: 0 auto; line-height: 1.7; }
+
+  /* Scroll-to-form CTA button */
+  .hero-register-btn {
+    display: inline-block; margin-top: 22px;
+    background: linear-gradient(135deg, var(--amber-dark), var(--amber));
+    color: var(--white); font-size: 14px; font-weight: 700;
+    padding: 13px 28px; border-radius: 100px; text-decoration: none;
+    box-shadow: 0 4px 18px rgba(255,143,0,.35);
+    transition: transform .2s, box-shadow .2s; letter-spacing: .01em;
+  }
+  .hero-register-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(255,143,0,.45); }
+  .hero-btn-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12px; color: rgba(255,255,255,.85); display: block; margin-top: 3px; }
+
+  /* ── Divider ── */
+  .divider { border: none; border-top: 1px solid #E8E0D6; margin: 30px 0 0; }
+
+  /* ── Section ── */
+  .section { margin-top: 32px; }
+  .section-eyebrow { display: flex; flex-direction: column; gap: 2px; margin-bottom: 16px; }
+  .section-title-en { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--teal); }
+  .section-title-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12px; font-weight: 600; color: var(--teal-light); }
+  .section-heading { font-size: clamp(17px, 4.2vw, 22px); font-weight: 700; color: var(--text-dark); line-height: 1.3; margin-bottom: 4px; }
+  .section-heading-as { font-family: 'Hind Siliguri', sans-serif; font-size: clamp(14px, 3.5vw, 17px); font-weight: 600; color: var(--text-mid); margin-bottom: 18px; line-height: 1.4; }
+
+  /* ── Steps ── */
+  .steps { display: flex; flex-direction: column; gap: 12px; }
+  .step-card {
+    background: var(--white); border-radius: var(--radius-md);
+    padding: 18px 18px 18px 16px; box-shadow: var(--shadow-sm);
+    border-left: 4px solid var(--amber); display: flex; gap: 16px; align-items: flex-start;
+  }
+  .step-emoji { font-size: 26px; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+  .step-num { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); margin-bottom: 2px; }
+  .step-title-en { font-size: 14.5px; font-weight: 700; color: var(--text-dark); margin-bottom: 2px; }
+  .step-title-as { font-family: 'Hind Siliguri', sans-serif; font-size: 13px; font-weight: 600; color: var(--teal-dark); margin-bottom: 5px; }
+  .step-desc-en { font-size: 13px; color: var(--text-mid); line-height: 1.55; margin-bottom: 4px; }
+  .step-desc-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12.5px; color: var(--text-soft); line-height: 1.6; }
+
+  /* ── Payment Card ── */
+  .payment-card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); overflow: hidden; }
+  .payment-header { background: linear-gradient(135deg, var(--teal-dark), var(--teal)); padding: 16px 20px; color: var(--white); }
+  .payment-header-en { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+  .payment-header-as { font-family: 'Hind Siliguri', sans-serif; font-size: 13px; font-weight: 500; color: rgba(255,255,255,.8); }
+  .payment-row { display: flex; align-items: flex-start; gap: 14px; padding: 16px 20px; border-bottom: 1px dashed #EAE4DC; }
+  .payment-row:last-of-type { border-bottom: none; }
+  .payment-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+  .payment-row-en { font-size: 13.5px; font-weight: 600; color: var(--text-dark); margin-bottom: 2px; }
+  .payment-row-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12.5px; color: var(--text-soft); line-height: 1.55; }
+
+  /* ── Benefits ── */
+  .benefits-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .benefit-card { background: var(--white); border-radius: var(--radius-md); padding: 16px 14px; box-shadow: var(--shadow-sm); border-top: 3px solid var(--teal); }
+  .benefit-card:nth-child(2) { border-top-color: var(--amber); }
+  .benefit-card:nth-child(3) { border-top-color: var(--green); }
+  .benefit-card:nth-child(4) { border-top-color: var(--teal-light); }
+  .benefit-card:nth-child(5) { border-top-color: var(--amber-light); }
+  .benefit-icon { font-size: 22px; margin-bottom: 8px; display: block; }
+  .benefit-en { font-size: 12.5px; font-weight: 700; color: var(--text-dark); margin-bottom: 3px; line-height: 1.35; }
+  .benefit-as { font-family: 'Hind Siliguri', sans-serif; font-size: 11.5px; color: var(--text-soft); line-height: 1.45; }
+
+  /* ── Eligibility ── */
+  .eligibility { background: var(--amber-pale); border-radius: var(--radius-lg); padding: 20px; border: 1px solid rgba(255,143,0,.2); }
+  .eligibility-title-en { font-size: 14px; font-weight: 700; color: var(--amber-dark); margin-bottom: 2px; }
+  .eligibility-title-as { font-family: 'Hind Siliguri', sans-serif; font-size: 13px; font-weight: 600; color: var(--amber); margin-bottom: 14px; }
+  .elig-list { display: flex; flex-direction: column; gap: 10px; }
+  .elig-item { display: flex; align-items: flex-start; gap: 10px; }
+  .elig-check { width: 20px; height: 20px; background: var(--teal); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+  .elig-check svg { width: 11px; height: 11px; }
+  .elig-text-en { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-bottom: 1px; }
+  .elig-text-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12px; color: var(--text-mid); }
+
+  /* ── FAQ ── */
+  .faq { display: flex; flex-direction: column; gap: 8px; }
+  details { background: var(--white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); overflow: hidden; }
+  details[open] { box-shadow: var(--shadow-md); }
+  summary {
+    list-style: none; padding: 15px 18px; font-size: 13.5px; font-weight: 600; color: var(--text-dark);
+    cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    -webkit-tap-highlight-color: transparent; user-select: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: ''; display: block; width: 18px; height: 18px; flex-shrink: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2300897B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: center; transition: transform .25s ease;
+  }
+  details[open] summary::after { transform: rotate(180deg); }
+  .faq-body { padding: 14px 18px 16px; border-top: 1px solid #EAE4DC; }
+  .faq-en { font-size: 13px; color: var(--text-mid); line-height: 1.65; margin-bottom: 8px; }
+  .faq-as { font-family: 'Hind Siliguri', sans-serif; font-size: 12.5px; color: var(--text-soft); line-height: 1.65; padding-top: 8px; border-top: 1px dashed #E0D8CE; }
+
+  /* ══════════════════════════════════════
+     REGISTRATION SECTION (iframe embed)
+  ══════════════════════════════════════ */
+  .reg-section { margin-top: 32px; scroll-margin-top: 12px; }
+
+  .reg-card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); overflow: hidden; }
+
+  .reg-header {
+    background: linear-gradient(135deg, #3E2723, var(--amber-dark), var(--amber));
+    padding: 20px 20px 16px; text-align: center;
+  }
+  .reg-header-emoji { font-size: 32px; display: block; margin-bottom: 8px; }
+  .reg-header-title-en { font-size: clamp(16px, 4.5vw, 20px); font-weight: 800; color: var(--white); margin-bottom: 4px; line-height: 1.25; }
+  .reg-header-title-as { font-family: 'Hind Siliguri', sans-serif; font-size: 14px; font-weight: 600; color: rgba(255,255,255,.82); }
+
+  /* Trust chips row */
+  .reg-trust {
+    display: flex; justify-content: center; gap: 7px; flex-wrap: wrap;
+    padding: 11px 16px; background: var(--amber-pale);
+    border-bottom: 1px solid rgba(255,143,0,.15);
+  }
+  .trust-chip {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 11px; font-weight: 700; color: var(--amber-dark);
+    background: var(--white); padding: 4px 10px;
+    border-radius: 100px; border: 1px solid rgba(255,143,0,.2); white-space: nowrap;
+  }
+
+  /* iframe wrapper — tall enough for the full Dokan form */
+  .reg-iframe-wrap {
+    position: relative;
+    width: 100%;
+    min-height: 920px; /* enough for most Dokan forms; JS expands if needed */
+    background: var(--white);
+  }
+
+  /* Spinner overlay */
+  .reg-loading {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+    background: var(--white); z-index: 2;
+    transition: opacity .4s ease;
+  }
+  .reg-loading.gone { opacity: 0; pointer-events: none; }
+
+  .spin-ring {
+    width: 42px; height: 42px;
+    border: 3px solid var(--teal-pale);
+    border-top-color: var(--teal);
+    border-radius: 50%;
+    animation: spin .85s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .loading-en { font-size: 13.5px; font-weight: 600; color: var(--text-mid); }
+  .loading-as { font-family: 'Hind Siliguri', sans-serif; font-size: 13px; color: var(--text-soft); }
+
+  /* The iframe itself */
+  .reg-iframe {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    border: none; display: block;
+    overflow: auto; -webkit-overflow-scrolling: touch;
+  }
+
+  /* Fallback link strip at bottom of the card */
+  .reg-fallback {
+    padding: 13px 20px; background: #FFF8F0;
+    border-top: 1px solid rgba(255,143,0,.12);
+    text-align: center; font-size: 12.5px; color: var(--text-soft); line-height: 1.7;
+  }
+  .reg-fallback a { color: var(--teal-dark); font-weight: 700; text-decoration: none; }
+  .reg-fallback a:hover { text-decoration: underline; }
+
+  /* ── Responsive ── */
+  @media (max-width: 380px) {
+    .benefits-grid { grid-template-columns: 1fr; }
+    .craft-arrow { display: none; }
+    .reg-iframe-wrap { min-height: 1060px; }
+  }
+  @media (min-width: 600px) {
+    .page { padding: 0 24px 64px; }
+    .hero { padding: 40px 0 28px; }
+    .step-card { padding: 20px 22px; }
+    .reg-iframe-wrap { min-height: 860px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="page" role="main">
+
+  <!-- ── Hero ── -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-badge">🧵 Artisan Partner Program</div>
+
+    <div class="hero-craft-path" aria-hidden="true">
+      <div class="craft-step"><span class="craft-emoji">🤲</span><span class="craft-label">You Create</span></div>
+      <span class="craft-arrow">→</span>
+      <div class="craft-step"><span class="craft-emoji">🏪</span><span class="craft-label">We List</span></div>
+      <span class="craft-arrow">→</span>
+      <div class="craft-step"><span class="craft-emoji">📦</span><span class="craft-label">We Ship</span></div>
+      <span class="craft-arrow">→</span>
+      <div class="craft-step"><span class="craft-emoji">💰</span><span class="craft-label">You Earn</span></div>
+    </div>
+
+    <h1>Your hands create it.<br>We find it a <span class="highlight">home.</span></h1>
+    <p class="hero-as as">আপুনি বনাওক। আমি বিক্ৰী কৰো। একেলগে আমি বৃদ্ধি পাওঁ।</p>
+    <p class="hero-sub">Join Traditional NorthEast as an Artisan Partner. We showcase your handcrafted products to buyers across India — you focus on your craft, we handle everything else.</p>
+    <p class="hero-sub-as as">Traditional NorthEast-ত শিল্পী অংশীদাৰ হিচাপে যোগ দিয়ক। আপোনাৰ হস্তশিল্প সমগ্ৰ ভাৰতত বিক্ৰী কৰক।</p>
+
+    <a href="#register" class="hero-register-btn">
+      📋 Register Now — It's Free
+      <span class="hero-btn-as as">বিনামূলীয়াকৈ নিবন্ধন কৰক ↓</span>
+    </a>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── How It Works ── -->
+  <section class="section" aria-labelledby="steps-heading">
+    <div class="section-eyebrow">
+      <span class="section-title-en">The Process</span>
+      <span class="section-title-as as">কাৰ্যপ্ৰণালী</span>
+    </div>
+    <h2 class="section-heading" id="steps-heading">How partnering works</h2>
+    <p class="section-heading-as as">অংশীদাৰিত্ব কেনেকৈ কাম কৰে</p>
+    <ol class="steps" aria-label="Partnership steps">
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">📋</div>
+        <div>
+          <div class="step-num">Step 1 · খোজ ১</div>
+          <div class="step-title-en">Fill the Registration Form</div>
+          <div class="step-title-as as">নিবন্ধন ফৰ্ম পূৰণ কৰক</div>
+          <p class="step-desc-en">Scroll down and fill the form right here on this page — your name, craft type, location. Takes less than 5 minutes.</p>
+          <p class="step-desc-as as">তলত স্ক্ৰ'ল কৰক আৰু এই পৃষ্ঠাতে ফৰ্ম পূৰণ কৰক। মাত্ৰ ৫ মিনিট লাগে।</p>
+        </div>
+      </li>
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">✅</div>
+        <div>
+          <div class="step-num">Step 2 · খোজ ২</div>
+          <div class="step-title-en">We Review &amp; Onboard You</div>
+          <div class="step-title-as as">আমি পৰীক্ষা কৰি অনবৰ্ড কৰো</div>
+          <p class="step-desc-en">Our team reviews your application and contacts you within 3–5 working days to discuss pricing, quality, and next steps.</p>
+          <p class="step-desc-as as">আমাৰ দল আপোনাৰ আবেদন পৰীক্ষা কৰি ৩–৫ কাৰ্যদিনৰ ভিতৰত যোগাযোগ কৰিব।</p>
+        </div>
+      </li>
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">🛍️</div>
+        <div>
+          <div class="step-num">Step 3 · খোজ ৩</div>
+          <div class="step-title-en">Your Products Go Live</div>
+          <div class="step-title-as as">আপোনাৰ সামগ্ৰী অনলাইনত উপলব্ধ হয়</div>
+          <p class="step-desc-en">We photograph, list, and market your products on our store and reseller network — reaching buyers across India and beyond.</p>
+          <p class="step-desc-as as">আমি আপোনাৰ সামগ্ৰীৰ ফটো তুলি, তালিকাভুক্ত কৰি, সমগ্ৰ ভাৰতত বিপণন কৰো।</p>
+        </div>
+      </li>
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">💸</div>
+        <div>
+          <div class="step-num">Step 4 · খোজ ৪</div>
+          <div class="step-title-en">Orders Come In — You Get Paid</div>
+          <div class="step-title-as as">অৰ্ডাৰ আহে — আপুনি পেমেণ্ট পায়</div>
+          <p class="step-desc-en">Orders arrive, we handle pickup and courier. Payment transferred to your bank after each delivery — via UPI or bank transfer.</p>
+          <p class="step-desc-as as">অৰ্ডাৰ হ'লে আমি কুৰিয়াৰ সামলাওঁ। ডেলিভাৰিৰ পিছত পেমেণ্ট আপোনাৰ একাউণ্টত ট্ৰান্সফাৰ হয়।</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Payment Model ── -->
+  <section class="section" aria-labelledby="payment-heading">
+    <div class="section-eyebrow">
+      <span class="section-title-en">How You Get Paid</span>
+      <span class="section-title-as as">পেমেণ্ট প্ৰক্ৰিয়া</span>
+    </div>
+    <h2 class="section-heading" id="payment-heading">Simple, fair, transparent</h2>
+    <p class="section-heading-as as">সহজ, ন্যায্য, স্বচ্ছ</p>
+    <div class="payment-card">
+      <div class="payment-header">
+        <div class="payment-header-en">💰 Payment Model — Pay After Sale</div>
+        <div class="payment-header-as as">বিক্ৰীৰ পিছত পেমেণ্ট মডেল</div>
+      </div>
+      <div class="payment-row">
+        <div class="payment-icon">🏷️</div>
+        <div>
+          <div class="payment-row-en">We agree on a price together</div>
+          <div class="payment-row-as as">আমি একেলগে এটা মূল্য নিৰ্ধাৰণ কৰো — কোনো আচৰিত কাটছাঁট নাই।</div>
+        </div>
+      </div>
+      <div class="payment-row">
+        <div class="payment-icon">📦</div>
+        <div>
+          <div class="payment-row-en">Product listed — we market it for you</div>
+          <div class="payment-row-as as">আপোনাৰ সামগ্ৰী আমাৰ ষ্ট'ৰ আৰু ৰিছেলাৰ নেটৱৰ্কত তালিকাভুক্ত হয়।</div>
+        </div>
+      </div>
+      <div class="payment-row">
+        <div class="payment-icon">🚚</div>
+        <div>
+          <div class="payment-row-en">Order placed — you prepare, we ship</div>
+          <div class="payment-row-as as">অৰ্ডাৰ হ'লে আপুনি সামগ্ৰী প্ৰস্তুত কৰক, আমি কুৰিয়াৰ সামলাওঁ।</div>
+        </div>
+      </div>
+      <div class="payment-row" style="background:var(--green-pale); border-bottom:none;">
+        <div class="payment-icon">✅</div>
+        <div>
+          <div class="payment-row-en" style="color:var(--green-dark);">Payment transferred to you after delivery</div>
+          <div class="payment-row-as as">ডেলিভাৰি নিশ্চিত হোৱাৰ পিছত আপোনাৰ একাউণ্টত পেমেণ্ট ট্ৰান্সফাৰ।</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Benefits ── -->
+  <section class="section" aria-labelledby="benefits-heading">
+    <div class="section-eyebrow">
+      <span class="section-title-en">Why Join Us</span>
+      <span class="section-title-as as">কিয় যোগ দিব</span>
+    </div>
+    <h2 class="section-heading" id="benefits-heading">What you gain as a partner</h2>
+    <p class="section-heading-as as">অংশীদাৰ হিচাপে আপুনি কি পাব</p>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">🌏</span>
+        <div class="benefit-en">Market access beyond your village</div>
+        <div class="benefit-as as">নিজ গাঁৱৰ বাহিৰত বজাৰ</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">⚖️</span>
+        <div class="benefit-en">Fair &amp; transparent pricing — always</div>
+        <div class="benefit-as as">ন্যায্য আৰু স্বচ্ছ মূল্য</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">🎓</span>
+        <div class="benefit-en">Training &amp; skill development support</div>
+        <div class="benefit-as as">প্ৰশিক্ষণ আৰু দক্ষতা বিকাশ</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">🔍</span>
+        <div class="benefit-en">Quality check &amp; onboarding guidance</div>
+        <div class="benefit-as as">গুণগত মান পৰীক্ষা আৰু সহায়</div>
+      </div>
+      <div class="benefit-card" style="grid-column: 1 / -1;">
+        <span class="benefit-icon" aria-hidden="true">🏷️</span>
+        <div class="benefit-en">Your craft under our trusted brand — buyers trust us, and that trust works for you</div>
+        <div class="benefit-as as">আমাৰ বিশ্বাসযোগ্য ব্ৰেণ্ডৰ অধীনত আপোনাৰ শিল্প — ক্ৰেতাসকলৰ আস্থা আপোনাৰ বাবে কাম কৰে।</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Eligibility ── -->
+  <section class="section" aria-labelledby="eligibility-heading">
+    <div class="section-eyebrow">
+      <span class="section-title-en">Eligibility</span>
+      <span class="section-title-as as">যোগ্যতা</span>
+    </div>
+    <h2 class="section-heading" id="eligibility-heading">Who can apply?</h2>
+    <p class="section-heading-as as">কোনে আবেদন কৰিব পাৰে?</p>
+    <div class="eligibility">
+      <div class="eligibility-title-en">✅ You are welcome if you are a…</div>
+      <div class="eligibility-title-as as">আপুনি স্বাগত যদি আপুনি এজন…</div>
+      <ul class="elig-list" role="list">
+        <li class="elig-item">
+          <div class="elig-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <div class="elig-text-en">Handloom weaver — Eri, Muga, Pat, or any traditional fabric</div>
+            <div class="elig-text-as as">হাতে বোৱা কাপোৰৰ শিল্পী — এৰী, মুগা, পাট, বা অন্য পৰম্পৰাগত কাপোৰ</div>
+          </div>
+        </li>
+        <li class="elig-item">
+          <div class="elig-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <div class="elig-text-en">Craft artisan — bamboo, cane, pottery, jewellery, or natural dyes</div>
+            <div class="elig-text-as as">হস্তশিল্পী — বাঁহ, বেত, মৃৎশিল্প, গহনা, বা প্ৰাকৃতিক ৰং</div>
+          </div>
+        </li>
+        <li class="elig-item">
+          <div class="elig-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <div class="elig-text-en">Self-help group (SHG) or weaver cooperative</div>
+            <div class="elig-text-as as">স্বনিৰ্ভৰশীল গোট (SHG) বা তাঁতী সমবায়</div>
+          </div>
+        </li>
+        <li class="elig-item">
+          <div class="elig-check" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <div class="elig-text-en">Based anywhere in Northeast India (Assam, Nagaland, Manipur, Meghalaya, Mizoram, Tripura, Arunachal, Sikkim)</div>
+            <div class="elig-text-as as">উত্তৰ-পূৱ ভাৰতৰ যিকোনো ঠাইত বাস কৰা শিল্পী</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── FAQ ── -->
+  <section class="section" aria-labelledby="faq-heading">
+    <div class="section-eyebrow">
+      <span class="section-title-en">FAQ</span>
+      <span class="section-title-as as">সচৰাচৰ সোধা প্ৰশ্ন</span>
+    </div>
+    <h2 class="section-heading" id="faq-heading">Your questions answered</h2>
+    <p class="section-heading-as as">আপোনাৰ প্ৰশ্নৰ উত্তৰ</p>
+    <div class="faq" role="list">
+      <details role="listitem">
+        <summary>Is there any registration fee?</summary>
+        <div class="faq-body">
+          <p class="faq-en"><strong>No fee at all.</strong> Joining is completely free. We earn only when your products sell — we grow together.</p>
+          <p class="faq-as as">কোনো মাচুল নাই। যোগদান সম্পূৰ্ণ বিনামূলীয়া।</p>
+        </div>
+      </details>
+      <details role="listitem">
+        <summary>When and how will I get paid?</summary>
+        <div class="faq-body">
+          <p class="faq-en">Payment is transferred to your bank account after the order is successfully delivered. We use UPI or direct bank transfer — you'll be notified each time.</p>
+          <p class="faq-as as">অৰ্ডাৰ সফলভাৱে ডেলিভাৰি হোৱাৰ পিছত আপোনাৰ বেংক একাউণ্টত পেমেণ্ট ট্ৰান্সফাৰ কৰা হয়।</p>
+        </div>
+      </details>
+      <details role="listitem">
+        <summary>Who decides the price of my product?</summary>
+        <div class="faq-body">
+          <p class="faq-en">We decide the price <strong>together with you</strong> — based on materials, time, and market demand. No surprises.</p>
+          <p class="faq-as as">আমি আপোনাৰ সৈতে একেলগে মূল্য নিৰ্ধাৰণ কৰো। কোনো চমক নাই।</p>
+        </div>
+      </details>
+      <details role="listitem">
+        <summary>Do I need to deliver products to a warehouse?</summary>
+        <div class="faq-body">
+          <p class="faq-en"><strong>No.</strong> We coordinate pickup from your location, or arrange a courier to collect from you directly.</p>
+          <p class="faq-as as">নালাগে। আমি আপোনাৰ ঠাইৰ পৰা পিকআপ সমন্বয় কৰো।</p>
+        </div>
+      </details>
+      <details role="listitem">
+        <summary>What if my product doesn't sell?</summary>
+        <div class="faq-body">
+          <p class="faq-en">You are <strong>not charged anything</strong>. We'll work with you on pricing or presentation — it's in our interest too.</p>
+          <p class="faq-as as">সামগ্ৰী বিক্ৰী নহ'লে আপোনাৰ কোনো চাৰ্জ নহয়। আমি একেলগে সমাধান বিচাৰিম।</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ══════════════════════════════════════
+       REGISTRATION FORM — Dokan iframe
+  ══════════════════════════════════════ -->
+  <section class="reg-section" id="register" aria-labelledby="reg-heading">
+
+    <div class="section-eyebrow">
+      <span class="section-title-en">Apply Now · এতিয়াই আবেদন কৰক</span>
+    </div>
+    <h2 class="section-heading" id="reg-heading">Register as an Artisan Partner</h2>
+    <p class="section-heading-as as">শিল্পী অংশীদাৰ হিচাপে নিবন্ধন কৰক</p>
+
+    <div class="reg-card">
+
+      <!-- Gradient header -->
+      <div class="reg-header">
+        <span class="reg-header-emoji" aria-hidden="true">🧵</span>
+        <div class="reg-header-title-en">Join Traditional NorthEast</div>
+        <div class="reg-header-title-as as">Traditional NorthEast-ত যোগ দিয়ক</div>
+      </div>
+
+      <!-- Trust chips -->
+      <div class="reg-trust" role="list" aria-label="Trust indicators">
+        <span class="trust-chip" role="listitem">✅ Free to join</span>
+        <span class="trust-chip" role="listitem">🔒 Secure form</span>
+        <span class="trust-chip" role="listitem">⏱️ 5 min to fill</span>
+        <span class="trust-chip" role="listitem">📞 We call you back</span>
+      </div>
+
+      <!-- iframe + spinner -->
+      <div class="reg-iframe-wrap" id="iframeWrap">
+
+        <div class="reg-loading" id="iframeLoader" aria-live="polite">
+          <div class="spin-ring" aria-hidden="true"></div>
+          <div class="loading-en">Loading registration form…</div>
+          <div class="loading-as as">নিবন্ধন ফৰ্ম লোড হৈ আছে…</div>
+        </div>
+
+        <!--
+          sandbox flags explained:
+          allow-forms          — form submission works
+          allow-scripts        — WordPress/WooCommerce JS runs (AJAX, reCAPTCHA, etc.)
+          allow-same-origin    — session cookies kept so the form can POST correctly
+          allow-popups         — any popup the form triggers is allowed
+          allow-popups-to-escape-sandbox — popups get full access (payment, OAuth)
+        -->
+        <iframe
+          id="regIframe"
+          class="reg-iframe"
+          src="https://traditionalnortheast.com/producer-registration-page/"
+          title="Artisan Partner Registration Form"
+          sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+          allow="payment"
+          loading="lazy"
+          scrolling="yes"
+        ></iframe>
+
+      </div><!-- /reg-iframe-wrap -->
+
+      <!-- Fallback if iframe blocked (e.g. X-Frame-Options) -->
+      <div class="reg-fallback">
+        Form not loading?
+        <a href="https://traditionalnortheast.com/producer-registration-page/" target="_blank" rel="noopener">
+          Open in browser →
+        </a>
+        &nbsp;|&nbsp;
+        <span class="as" style="font-family:'Hind Siliguri',sans-serif;font-size:12px;">
+          ফৰ্ম লোড নহ'লে
+          <a href="https://traditionalnortheast.com/producer-registration-page/" target="_blank" rel="noopener" style="color:var(--teal-dark);font-weight:700;">ইয়াত ক্লিক কৰক</a>
+        </span>
+      </div>
+
+    </div><!-- /reg-card -->
+  </section>
+
+</main>
+
+<script>
+(function () {
+  var iframe = document.getElementById('regIframe');
+  var loader = document.getElementById('iframeLoader');
+  var wrap   = document.getElementById('iframeWrap');
+
+  /* Hide spinner once iframe fires load */
+  iframe.addEventListener('load', function () {
+    loader.classList.add('gone');
+
+    /* Try same-origin height expansion */
+    try {
+      var h = iframe.contentWindow.document.documentElement.scrollHeight
+           || iframe.contentWindow.document.body.scrollHeight;
+      if (h > 500) {
+        wrap.style.minHeight = (h + 60) + 'px';
+        iframe.style.height  = (h + 60) + 'px';
+      }
+    } catch (e) {
+      /* Cross-origin — CSS min-height already handles it */
+    }
+  });
+
+  /* Smooth scroll for the hero CTA */
+  document.querySelectorAll('a[href="#register"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var target = document.getElementById('register');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
